@@ -1,6 +1,8 @@
 var searchData=
 [
-  ['for_20nox_0',['NOX Developer&apos;s Guide to the Git Repository for NOX',['../cvsrepos.html',1,'']]],
-  ['framework_1',['New LOCA Framework',['../new_loca_framework.html',1,'']]],
-  ['from_20your_20code_2',['Step 3: Call NOX from your code',['../step3.html',1,'']]]
+  ['enhancement_20requests_0',['Reporting Bugs and Making Enhancement Requests',['../index.html#bugs',1,'']]],
+  ['epetra_20tutorial_1',['NOX Epetra Tutorial',['../nox_epetra_tutorial.html',1,'']]],
+  ['examples_2',['Building the Examples',['../petsc_interface.html#build_nox_petsc_examples',1,'']]],
+  ['export_20makefile_20system_3',['Using the Export Makefile System',['../step4.html#step4_export_makefiles',1,'']]],
+  ['export_20makefiles_4',['Compiling Without using Export Makefiles',['../step4.html#step4_basics',1,'']]]
 ];

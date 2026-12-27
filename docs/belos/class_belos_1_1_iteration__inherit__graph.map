@@ -1,51 +1,97 @@
-<map id="Belos::Iteration&lt; ScalarType, MV, OP &gt;" name="Belos::Iteration&lt; ScalarType, MV, OP &gt;">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,515,181,555"/>
-<area shape="rect" id="Node000002" href="$class_belos_1_1_bi_c_g_stab_iter.html" title="This class implements the pseudo&#45;block BiCGStab iteration, where the basic BiCGStab algorithm is perf..." alt="" coords="250,99,427,139"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="94,502,103,429,124,335,141,284,164,235,192,190,228,149,248,135,251,139,231,153,197,193,169,238,146,286,129,336,108,430,99,502"/>
-<area shape="rect" id="Node000003" href="$class_belos_1_1_block_g_c_r_o_d_r_iter.html" title="Implementation of the Block GCRO&#45;DR (Block Recycling GMRES) iteration." alt="" coords="248,163,429,203"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="97,501,109,440,133,362,150,322,172,282,197,246,228,213,246,200,249,205,231,217,201,249,176,285,155,324,138,364,114,441,102,502"/>
-<area shape="rect" id="Node000004" href="$class_belos_1_1_c_g_iteration.html" title=" " alt="" coords="250,227,427,267"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="100,502,117,452,142,391,179,330,202,302,228,277,248,264,251,269,231,281,206,306,183,333,147,394,122,454,106,503"/>
-<area shape="rect" id="Node000010" href="$class_belos_1_1_fixed_point_iteration.html" title=" " alt="" coords="245,291,433,331"/>
-<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="107,502,126,464,153,421,187,378,228,341,249,329,251,334,231,345,191,382,157,424,131,467,111,504"/>
-<area shape="rect" id="Node000012" href="$class_belos_1_1_g_c_r_o_d_r_iter.html" title="This class implements the GCRODR iteration, where a single&#45;std::vector Krylov subspace is constructed..." alt="" coords="255,355,422,395"/>
-<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="118,503,165,453,195,427,228,405,254,393,256,398,231,410,199,431,169,457,121,506"/>
-<area shape="rect" id="Node000013" href="$class_belos_1_1_gmres_iteration.html" title=" " alt="" coords="250,419,427,459"/>
-<area shape="poly" id="edge12_Node000001_Node000013" title=" " alt="" coords="144,507,228,469,263,457,264,462,230,474,146,512"/>
-<area shape="rect" id="Node000016" href="$class_belos_1_1_l_s_q_r_iter.html" title="Implementation of the LSQR iteration." alt="" coords="233,483,444,523"/>
-<area shape="poly" id="edge15_Node000001_Node000016" title=" " alt="" coords="195,519,233,514,234,520,195,525"/>
-<area shape="rect" id="Node000017" href="$class_belos_1_1_minres_iteration.html" title=" " alt="" coords="250,547,427,587"/>
-<area shape="poly" id="edge16_Node000001_Node000017" title=" " alt="" coords="196,546,250,553,249,558,195,551"/>
-<area shape="rect" id="Node000019" href="$class_belos_1_1_p_c_p_g_iter.html" title="This class implements the PCPG iteration, where a single&#45;std::vector Krylov subspace is constructed...." alt="" coords="233,611,445,651"/>
-<area shape="poly" id="edge18_Node000001_Node000019" title=" " alt="" coords="146,559,230,597,264,609,263,614,228,602,144,564"/>
-<area shape="rect" id="Node000020" href="$class_belos_1_1_pseudo_block_gmres_iter.html" title="This class implements the pseudo&#45;block GMRES iteration, where a block Krylov subspace is constructed ..." alt="" coords="231,675,446,715"/>
-<area shape="poly" id="edge19_Node000001_Node000020" title=" " alt="" coords="121,564,169,614,199,639,231,661,255,673,253,678,228,666,195,644,165,618,118,568"/>
-<area shape="rect" id="Node000021" href="$class_belos_1_1_pseudo_block_t_f_q_m_r_iter.html" title="This class implements the preconditioned transpose&#45;free QMR algorithm for solving non&#45;Hermitian linea..." alt="" coords="229,739,448,779"/>
-<area shape="poly" id="edge20_Node000001_Node000021" title=" " alt="" coords="111,567,131,604,157,646,191,689,231,725,251,737,249,742,228,729,187,693,153,649,126,606,107,569"/>
-<area shape="rect" id="Node000022" href="$class_belos_1_1_r_c_g_iter.html" title="This class implements the RCG iteration, where a single&#45;std::vector Krylov subspace is constructed." alt="" coords="236,803,441,843"/>
-<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="106,568,122,617,147,677,183,738,206,765,231,789,249,801,246,805,228,793,202,769,179,741,142,679,117,619,100,569"/>
-<area shape="rect" id="Node000023" href="$class_belos_1_1_stochastic_c_g_iteration.html" title=" " alt="" coords="235,867,442,907"/>
-<area shape="poly" id="edge22_Node000001_Node000023" title=" " alt="" coords="102,568,114,630,138,706,155,746,176,785,201,822,231,853,248,865,245,869,228,857,197,825,172,788,150,749,133,708,109,631,97,570"/>
-<area shape="rect" id="Node000025" href="$class_belos_1_1_t_f_q_m_r_iter.html" title="This class implements the preconditioned transpose&#45;free QMR algorithm for solving non&#45;Hermitian linea..." alt="" coords="243,931,434,971"/>
-<area shape="poly" id="edge24_Node000001_Node000025" title=" " alt="" coords="99,568,108,641,129,735,146,784,169,833,197,878,231,917,247,929,244,933,228,921,192,881,164,835,141,786,124,736,103,642,94,569"/>
-<area shape="rect" id="Node000005" href="$class_belos_1_1_block_c_g_iter.html" title="Stub implementation of BlockCGIter, for ScalarType types for which Teuchos::LAPACK does NOT have a va..." alt="" coords="500,5,711,60"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="438,220,446,213,460,196,467,179,470,144,473,107,480,88,494,69,508,58,511,62,498,73,485,91,478,108,475,144,472,180,464,199,450,217,441,224"/>
-<area shape="rect" id="Node000006" href="$class_belos_1_1_block_c_g_iter_3_01_scalar_type_00_01_m_v_00_01_o_p_00_01true_01_4.html" title="Partial specialization for ScalarType types for which Teuchos::LAPACK has a valid implementation." alt="" coords="522,84,689,139"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="438,219,446,213,462,198,470,182,478,166,494,149,520,134,523,138,498,153,483,169,475,185,466,201,450,217,440,223"/>
-<area shape="rect" id="Node000007" href="$class_belos_1_1_c_g_iter.html" title="This class implements the preconditioned Conjugate Gradient (CG) iteration." alt="" coords="507,163,703,203"/>
-<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="435,221,521,201,522,206,437,227"/>
-<area shape="rect" id="Node000008" href="$class_belos_1_1_c_g_single_red_iter.html" title="This class implements the preconditioned single&#45;reduction Conjugate Gradient (CG) iteration." alt="" coords="517,227,694,267"/>
-<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="441,245,516,245,516,250,441,250"/>
-<area shape="rect" id="Node000009" href="$class_belos_1_1_pseudo_block_c_g_iter.html" title="This class implements the pseudo&#45;block CG iteration, where the basic CG algorithm is performed on all..." alt="" coords="510,291,701,331"/>
-<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="437,268,522,289,521,294,435,273"/>
-<area shape="rect" id="Node000011" href="$class_belos_1_1_fixed_point_iter.html" title="This class implements the preconditioned fixed point iteration." alt="" coords="517,355,694,395"/>
-<area shape="poly" id="edge10_Node000010_Node000011" title=" " alt="" coords="437,332,522,353,521,358,435,337"/>
-<area shape="rect" id="Node000014" href="$class_belos_1_1_block_f_gmres_iter.html" title="This class implements the block flexible GMRES iteration, where a block Krylov subspace is constructe..." alt="" coords="517,419,694,459"/>
-<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="441,437,516,437,516,442,441,442"/>
-<area shape="rect" id="Node000015" href="$class_belos_1_1_block_gmres_iter.html" title="This class implements the block GMRES iteration, where a block Krylov subspace is constructed...." alt="" coords="517,483,694,523"/>
-<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="437,460,522,481,521,486,435,465"/>
-<area shape="rect" id="Node000018" href="$class_belos_1_1_minres_iter.html" title="MINRES implementation." alt="" coords="522,547,689,587"/>
-<area shape="poly" id="edge17_Node000017_Node000018" title=" " alt="" coords="441,565,522,565,522,570,441,570"/>
-<area shape="rect" id="Node000024" href="$class_belos_1_1_pseudo_block_stochastic_c_g_iter.html" title="This class implements the stochastic pseudo&#45;block CG iteration, where the basic stochastic CG algorit..." alt="" coords="496,867,715,907"/>
-<area shape="poly" id="edge23_Node000023_Node000024" title=" " alt="" coords="456,885,496,885,496,890,456,890"/>
+<map id="Belos::Iteration&lt; ScalarType, MV, OP, DM &gt;" name="Belos::Iteration&lt; ScalarType, MV, OP, DM &gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,883,181,928"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="75,867,82,859,93,857,103,859,111,865,113,883,108,883,106,868,101,864,93,862,84,864,79,869"/>
+<area shape="poly" id="edge64_Node000001_Node000001" title=" " alt="" coords="58,870,54,849,59,829,72,815,93,809,106,811,117,817,130,835,131,860,121,884,116,882,126,859,125,837,114,821,105,816,93,815,75,819,64,832,60,849,63,869"/>
+<area shape="rect" id="Node000002" href="$class_belos_1_1_bi_c_g_stab_iter.html" title="This class implements the pseudo&#45;block BiCGStab iteration, where the basic BiCGStab algorithm is perf..." alt="" coords="1123,447,1329,492"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="98,867,111,815,132,752,162,686,181,654,203,625,260,562,312,512,363,471,415,439,470,413,531,390,685,346,746,332,795,329,844,334,906,346,1007,384,1107,424,1162,446,1157,447,1105,429,1005,389,905,351,844,340,795,335,746,338,686,351,533,395,472,418,417,444,366,476,316,516,264,566,207,629,185,657,166,688,136,754,116,817,104,869"/>
+<area shape="rect" id="Node000003" href="$class_belos_1_1_block_g_c_r_o_d_r_iter.html" title="Implementation of the Block GCRO&#45;DR (Block Recycling GMRES) iteration." alt="" coords="410,1539,616,1584"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="96,941,105,1073,123,1247,137,1334,155,1413,179,1476,192,1500,207,1518,228,1535,251,1549,303,1566,357,1573,412,1576,407,1576,357,1579,302,1571,249,1554,225,1540,203,1522,187,1503,174,1479,150,1414,132,1335,118,1248,100,1074,95,946"/>
+<area shape="rect" id="Node000004" href="$class_belos_1_1_c_g_iteration.html" title=" " alt="" coords="692,241,899,285"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="93,867,100,739,117,569,132,484,150,407,174,344,187,320,203,302,230,281,260,262,323,235,392,219,461,212,531,212,597,218,712,239,707,241,596,223,530,218,462,217,392,224,325,240,262,267,233,285,207,306,192,323,178,346,155,408,137,485,123,570,105,740,98,868"/>
+<area shape="rect" id="Node000011" href="$class_belos_1_1_current_solution_provider.html" title=" " alt="" coords="685,779,906,824"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="195,897,400,878,518,863,635,843,723,823,719,826,637,848,519,868,401,883,198,902"/>
+<area shape="rect" id="Node000015" href="$class_belos_1_1_l_s_q_r_iter.html" title="Implementation of the LSQR iteration." alt="" coords="1121,1123,1331,1168"/>
+<area shape="poly" id="edge44_Node000001_Node000015" title=" " alt="" coords="103,940,119,984,140,1031,169,1079,206,1120,251,1148,291,1160,336,1164,391,1172,534,1201,647,1217,760,1220,905,1210,1028,1191,1141,1168,1136,1169,1029,1196,906,1215,761,1226,647,1222,533,1206,390,1178,335,1170,290,1165,249,1153,203,1124,165,1082,135,1034,114,985,104,945"/>
+<area shape="rect" id="Node000017" href="$class_belos_1_1_p_c_p_g_iter.html" title="This class implements the PCPG iteration, where a single&#45;vector Krylov subspace is constructed...." alt="" coords="1120,1265,1332,1309"/>
+<area shape="poly" id="edge48_Node000001_Node000017" title=" " alt="" coords="99,941,112,995,131,1058,162,1121,182,1149,206,1174,236,1195,274,1213,320,1228,372,1242,492,1263,626,1276,763,1285,897,1288,1122,1290,1117,1291,897,1294,763,1290,625,1282,492,1268,371,1247,318,1233,272,1218,233,1199,203,1178,178,1153,158,1124,126,1060,107,997,99,946"/>
+<area shape="rect" id="Node000018" href="$class_belos_1_1_pseudo_block_gmres_iter.html" title="This class implements the pseudo&#45;block GMRES iteration, where a block Krylov subspace is constructed ..." alt="" coords="1119,7,1332,52"/>
+<area shape="poly" id="edge49_Node000001_Node000018" title=" " alt="" coords="93,868,101,731,119,545,133,451,151,365,174,294,188,267,203,245,249,198,301,158,356,123,415,93,477,69,540,49,670,21,798,7,920,3,1029,6,1121,14,1116,17,1029,11,920,8,799,12,671,26,541,54,478,74,417,98,359,127,304,162,253,202,207,249,192,269,179,296,156,367,138,452,124,546,106,731,98,868"/>
+<area shape="rect" id="Node000020" href="$class_belos_1_1_pseudo_block_t_f_q_m_r_iter.html" title="This class implements the preconditioned transpose&#45;free QMR algorithm for solving non&#45;Hermitian linea..." alt="" coords="1117,231,1334,276"/>
+<area shape="poly" id="edge50_Node000001_Node000020" title=" " alt="" coords="95,868,106,800,125,713,156,619,177,573,202,530,305,383,353,327,403,279,458,238,521,201,595,167,684,132,747,111,800,99,825,99,851,104,878,115,907,133,919,149,921,167,922,183,932,198,973,225,1020,242,1069,252,1119,258,1114,260,1069,258,1019,248,971,230,928,202,917,185,916,167,914,151,904,137,876,120,850,109,825,104,800,104,748,116,686,137,597,172,523,206,460,243,406,283,357,331,310,386,207,532,182,575,161,621,130,714,111,801,101,868"/>
+<area shape="rect" id="Node000021" href="$class_belos_1_1_r_c_g_iter.html" title="This class implements the RCG iteration, where a single&#45;stdvector Krylov subspace is constructed." alt="" coords="1124,1403,1328,1448"/>
+<area shape="poly" id="edge51_Node000001_Node000021" title=" " alt="" coords="98,941,112,1051,133,1189,147,1258,164,1320,184,1371,207,1405,230,1424,261,1440,297,1453,339,1464,434,1479,538,1486,644,1487,746,1484,905,1474,1018,1461,1120,1446,1126,1446,1019,1466,906,1479,746,1489,644,1492,538,1491,433,1484,338,1469,296,1459,259,1445,227,1429,203,1409,179,1373,159,1322,142,1259,128,1190,107,1051,97,946"/>
+<area shape="rect" id="Node000022" href="$class_belos_1_1_t_f_q_m_r_iter.html" title="This class implements the preconditioned transpose&#45;free QMR algorithm for solving non&#45;Hermitian linea..." alt="" coords="1131,953,1320,997"/>
+<area shape="poly" id="edge55_Node000001_Node000022" title=" " alt="" coords="194,930,205,931,400,968,553,990,707,999,906,996,1133,983,1128,985,906,1002,707,1005,553,996,399,973,204,936,197,934"/>
+<area shape="rect" id="Node000024" href="$class_belos_1_1_fixed_point_iteration.html" title=" " alt="" coords="692,454,899,499"/>
+<area shape="poly" id="edge33_Node000001_Node000024" title=" " alt="" coords="102,868,117,828,138,782,167,736,203,696,259,652,321,614,386,581,452,554,581,514,694,490,690,493,582,519,454,559,388,586,324,618,262,656,206,700,171,739,143,785,122,830,108,869"/>
+<area shape="rect" id="Node000025" href="$class_belos_1_1_g_c_r_o_d_r_iteration.html" title="Common base interface for GCRODRIter and FGCRODRIter." alt="" coords="692,1155,899,1200"/>
+<area shape="poly" id="edge36_Node000001_Node000025" title=" " alt="" coords="113,939,153,993,178,1019,206,1041,265,1073,328,1100,394,1122,459,1139,585,1161,695,1174,690,1175,585,1166,458,1144,392,1127,327,1105,263,1078,203,1045,174,1023,149,996,114,944"/>
+<area shape="rect" id="Node000027" href="$class_belos_1_1_gmres_iteration.html" title=" " alt="" coords="692,1419,899,1464"/>
+<area shape="poly" id="edge40_Node000001_Node000027" title=" " alt="" coords="100,941,117,1030,140,1139,170,1240,188,1279,207,1305,260,1347,319,1380,383,1405,449,1423,516,1435,580,1442,695,1448,689,1448,579,1447,515,1440,448,1428,382,1410,317,1385,257,1352,203,1309,183,1282,165,1242,135,1140,112,1031,100,946"/>
+<area shape="rect" id="Node000029" href="$class_belos_1_1_minres_iteration.html" title=" " alt="" coords="692,942,899,987"/>
+<area shape="poly" id="edge45_Node000001_Node000029" title=" " alt="" coords="196,912,694,954,691,958,197,917"/>
+<area shape="rect" id="Node000030" href="$class_belos_1_1_stochastic_c_g_iteration.html" title=" " alt="" coords="692,617,899,661"/>
+<area shape="poly" id="edge52_Node000001_Node000030" title=" " alt="" coords="108,868,146,806,172,776,203,750,262,717,326,691,391,671,457,656,584,639,694,635,690,638,585,644,458,662,393,676,328,696,265,722,206,755,176,779,150,809,113,870"/>
+<area shape="rect" id="Node000031" href="$class_belos_1_1_iteration.html" title=" " alt="" coords="391,772,636,834"/>
+<area shape="poly" id="edge56_Node000001_Node000031" title=" " alt="" coords="160,875,204,860,298,837,392,820,388,823,299,842,205,866,164,879"/>
+<area shape="poly" id="edge9_Node000004_Node000004" title=" " alt="" coords="771,223,781,216,795,214,809,216,819,222,823,231,822,241,817,239,818,232,815,226,808,221,796,219,783,221,775,227"/>
+<area shape="rect" id="Node000005" href="$class_belos_1_1_block_c_g_iter.html" title="Stub implementation of BlockCGIter, for ScalarType types for which Teuchos::LAPACK does NOT have a va..." alt="" coords="1106,76,1346,138"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="827,228,873,189,928,155,972,139,1017,126,1107,112,1103,115,1018,132,973,144,931,160,876,193,831,231"/>
+<area shape="rect" id="Node000007" href="$class_belos_1_1_c_g_single_red_iter.html" title="This class implements the preconditioned single&#45;reduction Conjugate Gradient (CG) iteration." alt="" coords="1123,301,1329,345"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="913,277,1125,307,1120,310,915,282"/>
+<area shape="rect" id="Node000008" href="$class_belos_1_1_pseudo_block_c_g_iter.html" title="This class implements the pseudo&#45;block CG iteration, where the basic CG algorithm is performed on all..." alt="" coords="1123,370,1329,415"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="878,288,930,304,1145,368,1140,370,929,310,880,293"/>
+<area shape="rect" id="Node000009" href="$class_belos_1_1_c_g_iteration.html" title=" " alt="" coords="1123,162,1329,207"/>
+<area shape="poly" id="edge10_Node000004_Node000009" title=" " alt="" coords="913,237,929,234,1124,200,1120,203,930,239,915,242"/>
+<area shape="rect" id="Node000006" href="$class_belos_1_1_block_c_g_iter_3_01_scalar_type_00_01_m_v_00_01_o_p_00_01_d_m_00_01true_01_4.html" title="Partial specialization for ScalarType types for which Teuchos::LAPACK has a valid implementation." alt="" coords="1561,153,1726,215"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="1360,123,1523,151,1563,162,1558,163,1521,156,1362,128"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="1344,190,1563,190,1558,193,1345,195"/>
+<area shape="poly" id="edge12_Node000009_Node000006" title=" " alt="" coords="1344,174,1563,176,1558,178,1345,179"/>
+<area shape="rect" id="Node000010" href="$class_belos_1_1_c_g_iter.html" title="This class implements the preconditioned Conjugate Gradient (CG) iteration." alt="" coords="1546,414,1741,459"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="1332,210,1347,217,1430,264,1507,318,1620,413,1615,414,1504,322,1427,269,1345,221,1333,215"/>
+<area shape="poly" id="edge15_Node000011_Node000002" title=" " alt="" coords="829,766,868,723,903,672,911,653,913,636,916,619,928,601,971,562,1020,531,1073,508,1126,491,1121,494,1075,513,1023,536,974,567,932,605,921,621,918,637,916,655,908,675,872,727,833,770"/>
+<area shape="poly" id="edge17_Node000011_Node000007" title=" " alt="" coords="833,767,871,724,889,699,903,673,913,643,915,616,910,567,907,519,913,493,927,464,945,440,966,419,1015,385,1069,359,1125,342,1120,345,1071,364,1018,389,970,423,949,444,932,467,918,494,913,519,915,567,921,616,918,644,908,675,894,702,875,728,837,770"/>
+<area shape="poly" id="edge23_Node000011_Node000008" title=" " alt="" coords="832,767,870,724,903,672,910,653,913,636,912,604,912,572,917,555,928,536,968,492,1017,458,1070,432,1125,414,1121,417,1072,436,1020,462,971,496,932,539,922,557,917,573,917,604,918,636,915,655,908,675,874,728,835,771"/>
+<area shape="poly" id="edge29_Node000011_Node000011" title=" " alt="" coords="771,762,781,755,795,753,809,755,819,761,823,769,822,780,817,778,818,770,815,764,808,760,796,758,783,760,775,766"/>
+<area shape="rect" id="Node000012" href="$class_belos_1_1_block_f_gmres_iter.html" title="This class implements the block flexible GMRES iteration, where a block Krylov subspace is constructe..." alt="" coords="1123,1334,1329,1379"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="905,832,908,835,917,851,923,871,928,920,927,978,922,1040,914,1160,919,1209,924,1229,932,1244,950,1265,970,1284,1018,1313,1071,1332,1125,1347,1120,1347,1069,1337,1016,1317,967,1288,946,1269,927,1247,919,1230,913,1210,909,1160,916,1040,921,978,923,920,918,872,912,853,903,838,904,837"/>
+<area shape="rect" id="Node000013" href="$class_belos_1_1_f_g_c_r_o_d_r_iter.html" title=" " alt="" coords="1123,1047,1329,1092"/>
+<area shape="poly" id="edge18_Node000011_Node000013" title=" " alt="" coords="903,831,908,835,919,854,921,874,922,893,932,912,952,934,971,950,1010,969,1054,984,1107,1007,1181,1047,1176,1047,1105,1012,1052,989,1008,974,968,954,948,938,927,915,917,894,916,874,914,856,904,838,903,836"/>
+<area shape="rect" id="Node000014" href="$class_belos_1_1_fixed_point_iter.html" title="This class implements the preconditioned fixed point iteration." alt="" coords="1123,531,1329,576"/>
+<area shape="poly" id="edge19_Node000011_Node000014" title=" " alt="" coords="823,765,878,701,928,653,975,626,1025,604,1124,574,1120,577,1026,609,977,631,931,657,882,705,827,769"/>
+<area shape="poly" id="edge20_Node000011_Node000015" title=" " alt="" coords="904,832,908,835,921,856,926,877,923,917,918,958,921,978,932,1000,970,1043,1018,1077,1070,1102,1123,1123,1118,1123,1068,1107,1015,1081,967,1047,927,1003,916,980,912,958,917,917,921,878,916,858,904,838,904,837"/>
+<area shape="rect" id="Node000016" href="$class_belos_1_1_minres_iter.html" title="MINRES implementation." alt="" coords="1128,823,1324,868"/>
+<area shape="poly" id="edge21_Node000011_Node000016" title=" " alt="" coords="920,812,1130,835,1125,837,922,817"/>
+<area shape="poly" id="edge22_Node000011_Node000017" title=" " alt="" coords="905,832,908,835,919,859,924,892,924,973,922,1054,924,1088,932,1112,967,1164,1004,1197,1049,1221,1107,1250,1136,1264,1130,1264,1105,1255,1046,1226,1001,1201,963,1168,927,1115,919,1089,916,1054,918,973,919,893,914,861,903,838,904,837"/>
+<area shape="poly" id="edge24_Node000011_Node000018" title=" " alt="" coords="834,767,872,725,890,700,903,673,909,638,911,577,911,414,913,251,918,191,927,156,945,133,965,113,1013,81,1066,58,1121,44,1117,47,1068,63,1016,86,969,117,949,137,932,159,923,192,919,251,917,414,917,577,914,638,908,674,894,702,877,728,837,771"/>
+<area shape="rect" id="Node000019" href="$class_belos_1_1_pseudo_block_stochastic_c_g_iter.html" title="This class implements the stochastic pseudo&#45;block CG iteration, where the basic stochastic CG algorit..." alt="" coords="1118,608,1334,670"/>
+<area shape="poly" id="edge25_Node000011_Node000019" title=" " alt="" coords="827,767,873,727,928,693,975,674,1024,661,1120,645,1115,648,1025,666,977,679,931,697,876,731,830,770"/>
+<area shape="poly" id="edge26_Node000011_Node000020" title=" " alt="" coords="833,767,872,724,889,699,903,673,910,647,912,613,912,532,913,451,918,418,927,392,945,369,965,348,1012,314,1064,289,1119,273,1115,276,1066,294,1015,319,968,352,949,372,932,395,923,419,918,452,917,532,918,613,915,648,908,675,894,702,876,728,837,770"/>
+<area shape="poly" id="edge27_Node000011_Node000021" title=" " alt="" coords="905,832,908,835,919,855,926,880,931,940,928,1012,920,1090,912,1167,909,1238,914,1298,921,1321,932,1340,950,1359,971,1376,1020,1400,1072,1415,1126,1425,1120,1425,1071,1420,1018,1405,968,1380,947,1363,928,1343,916,1323,909,1299,903,1238,907,1166,915,1089,922,1012,926,941,921,880,914,857,903,838,904,837"/>
+<area shape="poly" id="edge28_Node000011_Node000022" title=" " alt="" coords="886,827,907,834,1055,895,1179,952,1173,952,1053,900,905,839,887,832"/>
+<area shape="rect" id="Node000023" href="$class_belos_1_1_current_solution_provider.html" title=" " alt="" coords="1116,694,1336,739"/>
+<area shape="poly" id="edge30_Node000011_Node000023" title=" " alt="" coords="920,774,1118,737,1113,739,922,779"/>
+<area shape="poly" id="edge31_Node000023_Node000006" title=" " alt="" coords="1342,682,1344,680,1357,660,1360,641,1361,619,1368,594,1428,479,1497,371,1563,280,1614,218,1618,214,1567,283,1501,374,1433,482,1372,596,1366,620,1365,642,1362,662,1348,683,1345,686"/>
+<area shape="poly" id="edge32_Node000023_Node000010" title=" " alt="" coords="1332,685,1345,679,1430,625,1508,563,1574,504,1619,461,1623,457,1577,508,1512,567,1433,630,1347,684,1335,690"/>
+<area shape="poly" id="edge34_Node000024_Node000014" title=" " alt="" coords="914,495,1125,534,1120,536,915,500"/>
+<area shape="poly" id="edge35_Node000024_Node000024" title=" " alt="" coords="771,436,781,430,795,427,809,429,819,435,823,444,822,454,817,452,818,445,815,439,808,434,796,433,783,435,775,440"/>
+<area shape="poly" id="edge37_Node000025_Node000013" title=" " alt="" coords="901,1148,1136,1092,1131,1094,903,1154"/>
+<area shape="poly" id="edge39_Node000025_Node000025" title=" " alt="" coords="772,1137,781,1131,795,1129,809,1131,819,1137,823,1145,822,1156,818,1153,818,1146,815,1140,808,1136,796,1134,783,1136,775,1142"/>
+<area shape="rect" id="Node000026" href="$class_belos_1_1_g_c_r_o_d_r_iter.html" title="This class implements the GCRODR iteration, where a single&#45;vector Krylov subspace is constructed...." alt="" coords="1128,1195,1324,1240"/>
+<area shape="poly" id="edge38_Node000025_Node000026" title=" " alt="" coords="914,1186,1130,1208,1125,1209,914,1191"/>
+<area shape="poly" id="edge41_Node000027_Node000012" title=" " alt="" coords="914,1416,1120,1377,1125,1376,915,1421"/>
+<area shape="poly" id="edge43_Node000027_Node000027" title=" " alt="" coords="772,1401,781,1395,795,1393,809,1395,819,1401,823,1409,822,1421,818,1417,818,1410,815,1404,808,1400,796,1398,783,1400,774,1406"/>
+<area shape="rect" id="Node000028" href="$class_belos_1_1_block_gmres_iter.html" title="This class implements the block GMRES iteration, where a block Krylov subspace is constructed...." alt="" coords="1123,1473,1329,1517"/>
+<area shape="poly" id="edge42_Node000027_Node000028" title=" " alt="" coords="914,1454,1125,1482,1119,1482,914,1459"/>
+<area shape="poly" id="edge46_Node000029_Node000016" title=" " alt="" coords="893,935,1144,867,1140,870,895,940"/>
+<area shape="poly" id="edge47_Node000029_Node000029" title=" " alt="" coords="772,924,781,918,795,915,809,917,819,923,823,932,822,943,817,940,818,933,815,927,808,922,796,921,783,923,775,928"/>
+<area shape="poly" id="edge53_Node000030_Node000019" title=" " alt="" coords="913,636,1120,638,1115,640,915,642"/>
+<area shape="poly" id="edge54_Node000030_Node000030" title=" " alt="" coords="771,599,781,592,795,590,809,592,819,598,823,607,822,617,817,615,818,608,815,602,808,597,796,595,783,597,775,603"/>
+<area shape="poly" id="edge57_Node000031_Node000004" title=" " alt="" coords="521,756,540,674,573,568,620,454,649,398,683,347,717,311,757,284,754,288,721,315,687,350,654,401,625,456,578,570,545,675,526,757"/>
+<area shape="poly" id="edge58_Node000031_Node000011" title=" " alt="" coords="651,800,687,801,683,803,653,805"/>
+<area shape="poly" id="edge59_Node000031_Node000024" title=" " alt="" coords="547,758,604,680,633,633,659,585,665,564,667,545,671,528,683,509,702,497,699,501,687,513,676,530,672,546,671,565,664,587,637,635,608,683,551,761"/>
+<area shape="poly" id="edge60_Node000031_Node000025" title=" " alt="" coords="548,844,780,1155,775,1156,546,849"/>
+<area shape="poly" id="edge61_Node000031_Node000027" title=" " alt="" coords="533,845,601,1008,688,1211,786,1419,780,1419,683,1213,596,1010,532,851"/>
+<area shape="poly" id="edge62_Node000031_Node000029" title=" " alt="" coords="582,839,757,941,752,942,582,845"/>
+<area shape="poly" id="edge63_Node000031_Node000030" title=" " alt="" coords="634,762,659,741,669,725,670,708,672,690,683,672,702,660,699,664,687,675,677,692,676,708,674,726,663,745,638,766"/>
 </map>
