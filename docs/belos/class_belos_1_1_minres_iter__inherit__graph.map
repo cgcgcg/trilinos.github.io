@@ -1,7 +1,10 @@
-<map id="Belos::MinresIter&lt; ScalarType, MV, OP &gt;" name="Belos::MinresIter&lt; ScalarType, MV, OP &gt;">
-<area shape="rect" id="Node000001" title="MINRES implementation." alt="" coords="11,181,177,221"/>
-<area shape="rect" id="Node000002" href="$class_belos_1_1_minres_iteration.html" title=" " alt="" coords="5,93,183,133"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,147,97,181,91,181,91,147"/>
-<area shape="rect" id="Node000003" href="$class_belos_1_1_iteration.html" title=" " alt="" coords="6,5,182,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="97,59,97,93,91,93,91,59"/>
+<map id="Belos::MinresIter&lt; ScalarType, MV, OP, DM &gt;" name="Belos::MinresIter&lt; ScalarType, MV, OP, DM &gt;">
+<area shape="rect" id="Node000001" title="MINRES implementation." alt="" coords="497,40,692,85"/>
+<area shape="rect" id="Node000002" href="$class_belos_1_1_minres_iteration.html" title=" " alt="" coords="236,5,442,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="458,41,499,49,494,49,458,46"/>
+<area shape="rect" id="Node000003" href="$class_belos_1_1_iteration.html" title=" " alt="" coords="5,40,181,85"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="196,45,238,41,233,43,197,50"/>
+<area shape="rect" id="Node000004" href="$class_belos_1_1_current_solution_provider.html" title=" " alt="" coords="229,75,449,119"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="196,74,231,81,226,82,196,79"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="464,77,494,76,499,75,465,83"/>
 </map>

@@ -1,98 +1,147 @@
 <map id="BelosBlockFGmresIter.hpp" name="BelosBlockFGmresIter.hpp">
-<area shape="rect" id="Node000001" title="Belos concrete class for performing the block, flexible GMRES iteration." alt="" coords="1412,5,1607,31"/>
-<area shape="rect" id="Node000002" href="$_belos_config_defs_8hpp.html" title="Belos header file which uses auto&#45;configuration information to include necessary C++ headers." alt="" coords="1462,306,1619,331"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1607,19,1750,24,1915,35,2069,52,2132,63,2180,76,2214,89,2240,102,2262,121,2281,151,2291,180,2289,204,2277,224,2255,240,2225,252,2188,261,2096,272,1868,282,1747,289,1633,301,1606,306,1605,301,1632,296,1747,284,1868,277,2096,267,2187,256,2224,247,2253,235,2273,221,2284,203,2286,180,2276,153,2258,124,2237,106,2212,94,2178,81,2131,68,2069,57,1914,40,1749,30,1607,24"/>
-<area shape="rect" id="Node000006" href="$_belos_types_8hpp.html" title="Collection of types and exceptions used within the Belos solvers." alt="" coords="1578,225,1700,251"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1607,17,1778,25,1877,33,1977,45,2071,62,2154,84,2220,113,2244,131,2261,151,2267,165,2261,179,2193,191,2045,206,1715,233,1714,228,2044,200,2193,185,2257,175,2261,165,2257,153,2240,135,2217,118,2153,89,2070,67,1976,50,1876,38,1777,30,1607,23"/>
-<area shape="rect" id="Node000008" href="$_belos_gmres_iteration_8hpp.html" title="Pure virtual base class which augments the basic interface for a Gmres linear solver iteration." alt="" coords="1571,79,1755,104"/>
-<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="1535,28,1627,70,1624,75,1533,33"/>
-<area shape="rect" id="Node000011" title=" " alt="" coords="166,225,365,251"/>
-<area shape="poly" id="edge64_Node000001_Node000011" title=" " alt="" coords="1412,22,1206,25,951,33,705,51,605,64,529,81,458,110,391,148,334,186,291,219,288,214,330,182,388,143,455,105,527,76,604,59,705,46,950,28,1206,19,1412,17"/>
-<area shape="rect" id="Node000013" title=" " alt="" coords="895,306,1079,331"/>
-<area shape="poly" id="edge63_Node000001_Node000013" title=" " alt="" coords="1412,25,1052,43,867,60,791,70,733,81,641,101,606,118,590,133,575,153,563,176,562,192,569,204,584,213,632,228,694,248,795,280,892,301,891,306,794,286,693,253,631,233,582,218,565,207,557,193,558,175,570,151,586,129,603,113,639,95,732,76,790,65,866,54,1052,38,1412,20"/>
-<area shape="rect" id="Node000014" href="$_belos_linear_problem_8hpp.html" title="Class which describes the linear problem to be solved by the iterative solver." alt="" coords="792,79,972,104"/>
-<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="1412,33,985,81,985,76,1412,28"/>
-<area shape="rect" id="Node000015" href="$_belos_multi_vec_traits_8hpp.html" title="Declaration of basic traits for the multivector type." alt="" coords="585,152,762,177"/>
-<area shape="poly" id="edge59_Node000001_Node000015" title=" " alt="" coords="1412,23,1257,27,1073,36,901,54,832,66,780,81,755,94,732,110,695,143,692,139,729,105,752,89,778,76,831,61,901,48,1073,31,1256,22,1412,18"/>
-<area shape="rect" id="Node000018" title=" " alt="" coords="615,306,844,331"/>
-<area shape="poly" id="edge61_Node000001_Node000018" title=" " alt="" coords="1412,23,1194,27,920,36,655,53,546,66,463,81,364,102,284,120,250,135,217,156,186,185,156,227,139,245,116,257,91,265,65,269,22,268,8,265,3,258,14,253,36,250,133,250,316,264,603,296,643,301,642,307,603,301,315,269,133,256,37,255,15,258,9,259,11,260,22,263,65,264,90,260,114,252,135,241,152,224,182,182,214,151,247,130,283,115,363,97,462,76,545,61,654,48,920,31,1194,21,1412,17"/>
-<area shape="rect" id="Node000022" href="$_belos_operator_traits_8hpp.html" title="Class which defines basic traits for the operator type." alt="" coords="1420,152,1599,177"/>
-<area shape="poly" id="edge58_Node000001_Node000022" title=" " alt="" coords="1512,31,1512,138,1507,138,1507,31"/>
-<area shape="rect" id="Node000023" title=" " alt="" coords="786,152,977,177"/>
-<area shape="poly" id="edge65_Node000001_Node000023" title=" " alt="" coords="1444,33,1202,81,1057,117,935,151,934,146,1055,112,1201,76,1443,28"/>
-<area shape="rect" id="Node000024" href="$_belos_mat_ortho_manager_8hpp.html" title="Templated virtual class for providing orthogonalization/orthonormalization methods with matrix&#45;based ..." alt="" coords="1214,79,1416,104"/>
-<area shape="poly" id="edge36_Node000001_Node000024" title=" " alt="" coords="1479,33,1360,76,1359,71,1477,28"/>
-<area shape="rect" id="Node000026" href="$_belos_output_manager_8hpp.html" title="Class which manages the output and verbosity of the Belos solvers." alt="" coords="1775,152,1962,177"/>
-<area shape="poly" id="edge48_Node000001_Node000026" title=" " alt="" coords="1607,28,1687,46,1729,59,1768,76,1814,107,1850,140,1847,144,1811,111,1766,81,1727,64,1686,51,1606,33"/>
-<area shape="rect" id="Node000028" href="$_belos_status_test_8hpp.html" title="Pure virtual base class for defining the status testing capabilities of Belos." alt="" coords="1922,79,2076,104"/>
-<area shape="poly" id="edge53_Node000001_Node000028" title=" " alt="" coords="1589,28,1909,74,1908,80,1588,33"/>
-<area shape="rect" id="Node000030" title=" " alt="" coords="2400,79,2542,104"/>
-<area shape="poly" id="edge60_Node000001_Node000030" title=" " alt="" coords="1607,22,1949,42,2380,76,2386,77,2385,82,2380,81,1949,47,1607,27"/>
-<area shape="rect" id="Node000031" title=" " alt="" coords="2567,79,2794,104"/>
-<area shape="poly" id="edge62_Node000001_Node000031" title=" " alt="" coords="1607,21,2015,42,2553,76,2553,81,2014,47,1607,26"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="1310,394,1426,419"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1518,334,1405,390,1403,385,1516,329"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="1450,394,1630,419"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1543,332,1543,380,1538,380,1538,332"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="1654,387,1869,427"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1571,329,1701,379,1699,384,1569,334"/>
-<area shape="poly" id="edge6_Node000006_Node000002" title=" " alt="" coords="1626,253,1567,299,1564,295,1623,249"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="1644,306,1794,331"/>
-<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="1653,249,1699,294,1695,298,1649,253"/>
-<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="1675,103,1695,131,1716,169,1723,190,1726,211,1723,232,1714,252,1697,267,1668,281,1600,305,1598,300,1666,277,1694,263,1710,249,1718,231,1720,212,1718,191,1711,171,1691,134,1671,106"/>
-<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="1665,105,1658,178,1649,213,1644,211,1652,177,1660,104"/>
-<area shape="rect" id="Node000009" href="$_belos_iteration_8hpp.html" title="Pure virtual base class which describes the basic interface to the linear solver iteration." alt="" coords="1255,152,1396,177"/>
-<area shape="poly" id="edge11_Node000008_Node000009" title=" " alt="" coords="1609,107,1394,152,1393,146,1608,101"/>
-<area shape="poly" id="edge12_Node000009_Node000002" title=" " alt="" coords="1362,175,1410,195,1459,223,1497,258,1526,293,1522,296,1493,261,1456,227,1408,199,1360,180"/>
-<area shape="poly" id="edge13_Node000009_Node000006" title=" " alt="" coords="1376,175,1576,220,1574,225,1375,180"/>
-<area shape="rect" id="Node000010" title=" " alt="" coords="1101,225,1244,251"/>
-<area shape="poly" id="edge14_Node000009_Node000010" title=" " alt="" coords="1302,180,1211,222,1208,217,1300,175"/>
-<area shape="poly" id="edge15_Node000009_Node000011" title=" " alt="" coords="1255,179,1243,180,1002,199,813,206,623,213,379,228,379,223,622,208,813,201,1002,193,1243,175,1255,173"/>
-<area shape="rect" id="Node000012" title=" " alt="" coords="1268,225,1402,251"/>
-<area shape="poly" id="edge16_Node000009_Node000012" title=" " alt="" coords="1330,177,1334,211,1329,212,1324,178"/>
-<area shape="poly" id="edge17_Node000009_Node000013" title=" " alt="" coords="1355,175,1382,189,1407,208,1422,229,1422,241,1416,252,1394,269,1363,283,1281,302,1185,313,1093,319,1092,313,1184,308,1280,297,1361,278,1391,265,1412,249,1417,239,1417,230,1404,211,1379,194,1352,180"/>
-<area shape="poly" id="edge34_Node000014_Node000011" title=" " alt="" coords="814,107,701,128,573,155,433,190,317,224,315,219,432,185,572,149,700,122,813,101"/>
-<area shape="poly" id="edge19_Node000014_Node000015" title=" " alt="" coords="849,107,721,150,719,145,847,101"/>
-<area shape="poly" id="edge31_Node000014_Node000022" title=" " alt="" coords="972,100,1407,149,1406,154,972,105"/>
-<area shape="poly" id="edge35_Node000014_Node000023" title=" " alt="" coords="884,104,884,138,879,138,879,104"/>
-<area shape="poly" id="edge20_Node000015_Node000006" title=" " alt="" coords="763,174,774,175,1222,209,1564,230,1564,235,1222,214,773,180,762,179"/>
-<area shape="poly" id="edge29_Node000015_Node000012" title=" " alt="" coords="763,173,774,175,1013,197,1255,223,1254,228,1012,203,773,180,762,179"/>
-<area shape="rect" id="Node000016" href="$_belos_stub_tsqr_adapter_8hpp.html" title="&quot;Stub&quot; TSQR adapter for unsupported multivector types." alt="" coords="389,225,580,251"/>
-<area shape="poly" id="edge21_Node000015_Node000016" title=" " alt="" coords="644,180,529,223,527,218,642,175"/>
-<area shape="poly" id="edge30_Node000015_Node000018" title=" " alt="" coords="678,177,684,210,696,250,718,293,713,296,691,252,679,212,673,178"/>
-<area shape="rect" id="Node000021" title=" " alt="" coords="706,225,874,251"/>
-<area shape="poly" id="edge28_Node000015_Node000021" title=" " alt="" coords="694,175,760,216,758,220,691,180"/>
-<area shape="poly" id="edge22_Node000016_Node000002" title=" " alt="" coords="580,244,1448,308,1447,313,580,249"/>
-<area shape="poly" id="edge24_Node000016_Node000013" title=" " alt="" coords="558,248,901,301,900,307,557,253"/>
-<area shape="rect" id="Node000017" title=" " alt="" coords="125,299,353,339"/>
-<area shape="poly" id="edge23_Node000016_Node000017" title=" " alt="" coords="449,253,312,297,310,292,448,248"/>
-<area shape="poly" id="edge25_Node000016_Node000018" title=" " alt="" coords="521,248,682,299,680,304,519,253"/>
-<area shape="rect" id="Node000019" title=" " alt="" coords="378,306,591,331"/>
-<area shape="poly" id="edge26_Node000016_Node000019" title=" " alt="" coords="487,251,487,292,482,292,482,251"/>
-<area shape="rect" id="Node000020" title=" " alt="" coords="14,306,101,331"/>
-<area shape="poly" id="edge27_Node000016_Node000020" title=" " alt="" coords="389,253,257,272,113,301,102,304,100,299,112,296,256,267,388,247"/>
-<area shape="poly" id="edge32_Node000022_Node000002" title=" " alt="" coords="1514,177,1538,292,1533,293,1509,178"/>
-<area shape="poly" id="edge33_Node000022_Node000006" title=" " alt="" coords="1532,175,1607,216,1604,221,1529,180"/>
-<area shape="poly" id="edge37_Node000024_Node000002" title=" " alt="" coords="1214,104,1110,122,1068,136,1042,154,1039,164,1043,177,1054,218,1063,234,1080,248,1108,262,1145,274,1242,293,1349,304,1448,311,1448,316,1349,310,1241,298,1144,279,1106,267,1077,253,1059,237,1049,221,1038,178,1034,164,1038,150,1066,131,1108,117,1213,99"/>
-<area shape="poly" id="edge38_Node000024_Node000006" title=" " alt="" coords="1417,99,1531,118,1580,132,1613,150,1624,163,1632,179,1640,211,1635,212,1627,181,1619,166,1609,154,1578,137,1530,123,1416,105"/>
-<area shape="poly" id="edge46_Node000024_Node000015" title=" " alt="" coords="1213,106,776,154,776,149,1213,101"/>
-<area shape="poly" id="edge47_Node000024_Node000022" title=" " alt="" coords="1347,102,1466,145,1464,150,1345,107"/>
-<area shape="rect" id="Node000025" href="$_belos_ortho_manager_8hpp.html" title="Templated virtual class for providing orthogonalization/orthonormalization methods." alt="" coords="1052,152,1231,177"/>
-<area shape="poly" id="edge39_Node000024_Node000025" title=" " alt="" coords="1288,106,1184,149,1181,144,1286,102"/>
-<area shape="poly" id="edge40_Node000025_Node000002" title=" " alt="" coords="1127,179,1110,195,1094,213,1086,232,1087,241,1092,249,1114,266,1149,280,1192,292,1242,300,1348,311,1448,315,1448,320,1348,316,1241,305,1191,297,1147,285,1112,271,1088,252,1082,242,1081,231,1089,210,1106,191,1124,175"/>
-<area shape="poly" id="edge41_Node000025_Node000006" title=" " alt="" coords="1222,175,1564,223,1563,229,1221,180"/>
-<area shape="poly" id="edge45_Node000025_Node000010" title=" " alt="" coords="1149,177,1164,212,1160,214,1144,179"/>
-<area shape="poly" id="edge43_Node000025_Node000012" title=" " alt="" coords="1174,175,1292,218,1290,223,1172,180"/>
-<area shape="poly" id="edge42_Node000025_Node000013" title=" " alt="" coords="1117,180,1082,200,1046,227,1019,261,1000,295,995,292,1015,258,1042,223,1079,195,1115,175"/>
-<area shape="poly" id="edge44_Node000025_Node000018" title=" " alt="" coords="1112,180,774,304,773,299,1110,175"/>
-<area shape="poly" id="edge49_Node000026_Node000002" title=" " alt="" coords="1858,180,1815,215,1757,253,1682,284,1609,305,1607,300,1680,279,1755,248,1812,211,1854,175"/>
-<area shape="poly" id="edge50_Node000026_Node000006" title=" " alt="" coords="1832,180,1690,224,1689,219,1831,175"/>
-<area shape="poly" id="edge52_Node000026_Node000012" title=" " alt="" coords="1783,180,1416,229,1415,223,1782,175"/>
-<area shape="rect" id="Node000027" title=" " alt="" coords="1826,225,2052,251"/>
-<area shape="poly" id="edge51_Node000026_Node000027" title=" " alt="" coords="1882,176,1920,214,1916,218,1878,180"/>
-<area shape="poly" id="edge56_Node000028_Node000002" title=" " alt="" coords="2003,104,2011,137,2027,176,2043,197,2062,214,2073,231,2073,242,2066,252,2051,265,2032,275,1983,289,1925,296,1860,299,1731,298,1676,298,1633,301,1606,306,1605,301,1632,296,1675,293,1731,292,1860,293,1924,291,1982,284,2030,270,2048,261,2062,249,2068,240,2068,233,2058,218,2039,201,2022,179,2006,139,1998,105"/>
-<area shape="poly" id="edge54_Node000028_Node000006" title=" " alt="" coords="2076,94,2145,101,2207,116,2231,127,2246,141,2249,159,2237,179,2215,187,2169,195,2027,211,1714,235,1714,229,2026,205,2168,190,2213,182,2233,175,2243,158,2241,144,2228,131,2206,121,2144,107,2076,99"/>
-<area shape="poly" id="edge55_Node000028_Node000009" title=" " alt="" coords="1922,102,1697,124,1410,154,1410,149,1696,118,1922,97"/>
-<area shape="rect" id="Node000029" title=" " alt="" coords="2036,152,2223,177"/>
-<area shape="poly" id="edge57_Node000028_Node000029" title=" " alt="" coords="2021,102,2098,143,2095,148,2019,106"/>
+<area shape="rect" id="Node000001" title="Belos concrete class for performing the block, flexible GMRES iteration." alt="" coords="1235,5,1429,33"/>
+<area shape="rect" id="Node000002" href="$_belos_config_defs_8hpp.html" title="Belos header file which uses auto&#45;configuration information to include necessary C++ headers." alt="" coords="1038,392,1194,420"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1232,22,914,31,712,40,506,53,314,72,155,97,93,112,47,130,18,149,10,159,8,169,8,247,12,278,24,299,43,317,70,333,125,349,219,362,486,382,783,394,1025,403,1019,403,783,399,486,387,219,367,123,354,68,338,40,321,19,303,7,279,3,248,3,169,6,157,14,145,44,125,92,107,154,92,313,66,505,47,711,34,914,26,1237,20"/>
+<area shape="rect" id="Node000007" href="$_belos_types_8hpp.html" title="Collection of types and exceptions used within the Belos solvers." alt="" coords="1371,308,1493,336"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1376,31,1420,49,1469,75,1515,110,1534,131,1550,156,1556,181,1552,212,1543,241,1533,262,1509,285,1481,303,1479,298,1506,281,1528,258,1538,239,1547,211,1550,181,1546,158,1530,135,1511,114,1466,79,1418,54,1375,36"/>
+<area shape="rect" id="Node000010" href="$_belos_current_solution_provider_8hpp.html" title="Optional interface for iterations that can provide a current solution estimate." alt="" coords="1123,81,1362,109"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="1318,32,1272,73,1269,69,1314,35"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="829,308,1027,336"/>
+<area shape="poly" id="edge97_Node000001_Node000013" title=" " alt="" coords="1232,23,1035,34,914,42,791,55,671,72,563,95,475,124,440,140,414,159,398,175,390,191,380,233,376,247,379,258,399,269,437,279,549,295,685,306,816,316,811,316,685,311,548,300,435,284,397,274,375,262,371,247,375,232,385,189,394,172,410,155,438,136,473,119,562,90,670,67,790,50,914,37,1034,28,1237,21"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="3416,392,3600,420"/>
+<area shape="poly" id="edge96_Node000001_Node000015" title=" " alt="" coords="1429,18,2031,24,2450,31,2889,44,3306,62,3658,88,3796,104,3901,123,3968,144,3987,155,3993,169,3993,248,3988,281,3971,303,3947,321,3916,338,3801,361,3610,392,3609,387,3800,356,3914,333,3944,316,3968,300,3983,279,3988,247,3988,170,3983,159,3966,148,3900,128,3795,110,3657,94,3306,68,2889,49,2450,37,2031,29,1429,23"/>
+<area shape="rect" id="Node000016" href="$_belos_linear_problem_8hpp.html" title="Class which describes the linear problem to be solved by the iterative solver." alt="" coords="869,157,1048,184"/>
+<area shape="poly" id="edge47_Node000001_Node000016" title=" " alt="" coords="1233,32,1152,52,1109,66,1068,83,1021,114,983,148,980,143,1018,110,1065,79,1107,61,1150,47,1238,31"/>
+<area shape="rect" id="Node000017" href="$_belos_multi_vec_traits_8hpp.html" title="Declaration of basic traits for the multivector type." alt="" coords="1738,232,1915,260"/>
+<area shape="poly" id="edge93_Node000001_Node000017" title=" " alt="" coords="1429,27,1524,45,1573,60,1620,79,1676,111,1728,149,1806,221,1801,220,1725,153,1673,115,1618,83,1571,65,1522,51,1429,32"/>
+<area shape="rect" id="Node000023" href="$_belos_dense_mat_traits_8hpp.html" title=" " alt="" coords="4028,308,4214,336"/>
+<area shape="poly" id="edge94_Node000001_Node000023" title=" " alt="" coords="1429,19,2024,25,2876,37,3650,54,3902,66,3977,72,4010,79,4037,100,4059,126,4076,154,4091,184,4110,244,4120,294,4116,291,4105,245,4086,186,4072,157,4054,129,4033,104,4008,83,3976,77,3902,71,3649,60,2876,42,2024,30,1429,24"/>
+<area shape="rect" id="Node000026" href="$_belos_operator_traits_8hpp.html" title="Class which defines basic traits for the operator type." alt="" coords="966,232,1143,260"/>
+<area shape="poly" id="edge92_Node000001_Node000026" title=" " alt="" coords="1232,28,1170,47,1140,63,1113,83,1089,114,1073,150,1064,186,1058,219,1054,215,1058,185,1068,148,1084,111,1109,79,1137,58,1168,42,1237,26"/>
+<area shape="rect" id="Node000027" title=" " alt="" coords="701,232,891,260"/>
+<area shape="poly" id="edge98_Node000001_Node000027" title=" " alt="" coords="1232,26,1147,40,1048,63,998,80,948,102,902,128,859,159,832,189,811,221,808,217,828,185,856,155,899,123,946,97,996,75,1047,58,1147,35,1237,25"/>
+<area shape="rect" id="Node000028" href="$_belos_gmres_iteration_8hpp.html" title="Pure virtual base class which augments the basic interface for a Gmres linear solver iteration." alt="" coords="1328,157,1512,184"/>
+<area shape="poly" id="edge43_Node000001_Node000028" title=" " alt="" coords="1343,31,1377,80,1410,143,1405,142,1372,82,1341,36"/>
+<area shape="rect" id="Node000029" href="$_belos_mat_ortho_manager_8hpp.html" title="Templated virtual class for providing orthogonalization/orthonormalization methods with matrix&#45;based ..." alt="" coords="1739,81,1941,109"/>
+<area shape="poly" id="edge48_Node000001_Node000029" title=" " alt="" coords="1423,31,1736,78,1731,79,1423,36"/>
+<area shape="rect" id="Node000035" title=" " alt="" coords="3674,308,3816,336"/>
+<area shape="poly" id="edge95_Node000001_Node000035" title=" " alt="" coords="1429,25,1740,52,2197,96,2734,156,3011,191,3282,230,3493,266,3672,304,3667,304,3492,272,3281,235,3010,196,2733,161,2197,101,1739,57,1429,31"/>
+<area shape="rect" id="Node000042" title=" " alt="" coords="3841,308,3903,336"/>
+<area shape="poly" id="edge99_Node000001_Node000042" title=" " alt="" coords="1429,24,1760,45,2176,78,2516,111,2779,141,3042,178,3379,230,3602,262,3700,279,3829,308,3823,308,3699,284,3601,268,3378,235,3041,183,2779,146,2515,116,2176,84,1760,51,1429,29"/>
+<area shape="rect" id="Node000043" href="$_belos_output_manager_8hpp.html" title="Class which manages the output and verbosity of the Belos solvers." alt="" coords="78,232,263,260"/>
+<area shape="poly" id="edge82_Node000001_Node000043" title=" " alt="" coords="1232,22,994,28,698,37,432,55,337,68,305,75,284,83,248,112,219,148,198,186,183,219,178,217,193,183,215,145,244,108,281,79,303,70,336,63,431,50,697,32,994,23,1237,20"/>
+<area shape="rect" id="Node000045" href="$_belos_status_test_8hpp.html" title="Pure virtual base class for defining the status testing capabilities of Belos." alt="" coords="424,157,576,184"/>
+<area shape="poly" id="edge87_Node000001_Node000045" title=" " alt="" coords="1233,27,1033,48,915,63,798,84,664,118,552,154,550,149,662,113,797,78,914,58,1032,42,1238,26"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="1153,485,1268,512"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1131,418,1189,475,1184,473,1129,423"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="1293,485,1472,512"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="1155,418,1332,480,1327,479,1154,423"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="710,485,892,512"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="1073,420,862,483,861,477,1068,421"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="916,476,1129,521"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="1105,419,1057,468,1055,463,1100,421"/>
+<area shape="poly" id="edge7_Node000007_Node000002" title=" " alt="" coords="1384,336,1182,390,1181,385,1379,337"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="1357,392,1507,420"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="1434,334,1434,378,1430,375,1430,338"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1582,392,1810,420"/>
+<area shape="poly" id="edge9_Node000007_Node000009" title=" " alt="" coords="1475,334,1642,387,1636,387,1474,339"/>
+<area shape="poly" id="edge11_Node000010_Node000002" title=" " alt="" coords="1120,108,999,126,868,151,809,168,757,187,717,209,691,234,680,258,679,275,687,288,704,298,755,313,818,333,923,366,1025,391,1020,391,922,372,817,338,754,318,702,302,684,292,674,277,675,257,687,231,714,205,755,182,807,163,867,146,998,121,1125,106"/>
+<area shape="poly" id="edge41_Node000010_Node000007" title=" " alt="" coords="1363,104,1461,123,1501,137,1526,155,1536,174,1538,194,1533,214,1523,234,1494,270,1462,300,1460,296,1491,267,1519,231,1528,212,1533,193,1531,175,1522,158,1498,142,1460,128,1363,110"/>
+<area shape="rect" id="Node000011" href="$_belos_iteration_8hpp.html" title="Pure virtual base class which describes the basic interface to the linear solver iteration." alt="" coords="1320,232,1461,260"/>
+<area shape="poly" id="edge12_Node000010_Node000011" title=" " alt="" coords="1253,106,1282,142,1318,182,1363,223,1358,222,1314,186,1277,146,1251,111"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="2379,485,2512,512"/>
+<area shape="poly" id="edge42_Node000010_Node000014" title=" " alt="" coords="1243,107,1240,168,1245,256,1254,303,1269,349,1292,391,1324,426,1346,438,1381,448,1485,465,1622,477,1781,486,2109,494,2366,498,2361,498,2109,499,1781,491,1622,482,1484,470,1380,453,1344,443,1321,430,1288,394,1265,351,1249,304,1240,256,1235,168,1239,111"/>
+<area shape="poly" id="edge19_Node000010_Node000016" title=" " alt="" coords="1189,110,1025,155,1023,150,1194,108"/>
+<area shape="poly" id="edge13_Node000011_Node000002" title=" " alt="" coords="1370,260,1153,387,1151,382,1365,261"/>
+<area shape="poly" id="edge14_Node000011_Node000007" title=" " alt="" coords="1399,258,1420,295,1415,293,1397,263"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="1760,308,1901,336"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="1461,257,1747,306,1742,306,1461,262"/>
+<area shape="poly" id="edge16_Node000011_Node000013" title=" " alt="" coords="1317,259,1027,308,1026,302,1323,258"/>
+<area shape="poly" id="edge17_Node000011_Node000014" title=" " alt="" coords="1383,259,1361,295,1339,339,1333,363,1331,386,1335,408,1347,426,1361,433,1389,439,1484,451,1774,470,2104,484,2366,495,2361,495,2104,490,1774,476,1484,456,1388,444,1359,438,1344,430,1330,410,1326,386,1327,362,1334,338,1356,292,1378,262"/>
+<area shape="poly" id="edge18_Node000011_Node000015" title=" " alt="" coords="1461,248,1855,271,2071,288,2228,305,2283,319,2337,333,2485,353,2637,369,2937,390,3202,400,3403,405,3398,405,3202,405,2936,396,2637,375,2485,359,2335,338,2281,325,2228,311,2070,293,1855,276,1462,254"/>
+<area shape="poly" id="edge39_Node000016_Node000013" title=" " alt="" coords="958,183,936,294,932,291,954,186"/>
+<area shape="poly" id="edge20_Node000016_Node000017" title=" " alt="" coords="1049,177,1726,235,1721,237,1049,182"/>
+<area shape="poly" id="edge36_Node000016_Node000026" title=" " alt="" coords="976,182,1028,223,1023,222,975,187"/>
+<area shape="poly" id="edge40_Node000016_Node000027" title=" " alt="" coords="932,184,840,228,838,223,927,186"/>
+<area shape="poly" id="edge21_Node000017_Node000007" title=" " alt="" coords="1758,260,1509,309,1508,304,1753,261"/>
+<area shape="poly" id="edge29_Node000017_Node000014" title=" " alt="" coords="1747,260,1627,286,1581,299,1558,310,1545,332,1540,361,1547,393,1556,410,1571,426,1587,435,1612,444,1689,459,1792,470,1911,479,2161,490,2367,497,2361,497,2161,495,1911,484,1791,475,1688,464,1611,449,1584,440,1568,430,1552,413,1542,395,1534,361,1540,330,1554,306,1579,294,1626,281,1741,261"/>
+<area shape="rect" id="Node000018" href="$_belos_stub_tsqr_adapter_8hpp.html" title="&quot;Stub&quot; TSQR adapter for unsupported multivector types." alt="" coords="2026,308,2216,336"/>
+<area shape="poly" id="edge22_Node000017_Node000018" title=" " alt="" coords="1880,258,2056,304,2051,304,1879,263"/>
+<area shape="rect" id="Node000022" title=" " alt="" coords="1568,308,1736,336"/>
+<area shape="poly" id="edge28_Node000017_Node000022" title=" " alt="" coords="1798,260,1698,304,1696,299,1793,261"/>
+<area shape="poly" id="edge30_Node000017_Node000023" title=" " alt="" coords="1915,246,2733,265,3316,282,3915,305,4015,313,4010,313,3915,311,3316,288,2733,270,1915,252"/>
+<area shape="poly" id="edge23_Node000018_Node000002" title=" " alt="" coords="2023,331,1346,386,1210,398,1209,393,1345,381,2028,330"/>
+<area shape="poly" id="edge25_Node000018_Node000015" title=" " alt="" coords="2217,331,2235,333,2568,357,2897,376,3403,401,3398,401,2897,381,2568,362,2234,338,2217,337"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="2181,384,2408,428"/>
+<area shape="poly" id="edge24_Node000018_Node000019" title=" " alt="" coords="2150,334,2237,377,2232,376,2149,339"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="1944,392,2157,420"/>
+<area shape="poly" id="edge26_Node000018_Node000020" title=" " alt="" coords="2112,335,2073,383,2070,378,2108,337"/>
+<area shape="rect" id="Node000021" title=" " alt="" coords="1835,392,1920,420"/>
+<area shape="poly" id="edge27_Node000018_Node000021" title=" " alt="" coords="2080,336,1933,386,1925,389,1924,384,1931,381,2075,337"/>
+<area shape="poly" id="edge31_Node000023_Node000014" title=" " alt="" coords="4078,336,3894,385,3776,411,3656,431,3495,451,3329,467,3007,487,2727,497,2527,500,2527,495,2727,492,3007,482,3329,461,3494,446,3656,426,3775,405,3893,380,4073,337"/>
+<area shape="poly" id="edge32_Node000023_Node000015" title=" " alt="" coords="4030,335,3615,393,3615,388,4025,336"/>
+<area shape="rect" id="Node000024" href="$_belos_dense_solver_8hpp.html" title="Virtual base class which defines solvers for dense matrix type." alt="" coords="4848,392,5014,420"/>
+<area shape="poly" id="edge33_Node000023_Node000024" title=" " alt="" coords="4215,330,4834,395,4829,395,4215,335"/>
+<area shape="poly" id="edge34_Node000024_Node000014" title=" " alt="" coords="4879,420,4830,431,4613,449,4327,464,3642,485,2975,495,2527,500,2527,494,2975,490,3642,479,4326,459,4613,444,4829,426,4874,421"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="4838,485,5023,512"/>
+<area shape="poly" id="edge35_Node000024_Node000025" title=" " alt="" coords="4933,418,4933,471,4929,468,4929,422"/>
+<area shape="poly" id="edge37_Node000026_Node000002" title=" " alt="" coords="1061,258,1108,379,1103,377,1058,263"/>
+<area shape="poly" id="edge38_Node000026_Node000007" title=" " alt="" coords="1123,258,1358,305,1353,306,1122,263"/>
+<area shape="poly" id="edge44_Node000028_Node000002" title=" " alt="" coords="1394,184,1352,208,1310,235,1260,272,1213,313,1140,384,1137,379,1209,309,1257,268,1306,230,1350,203,1389,186"/>
+<area shape="poly" id="edge45_Node000028_Node000007" title=" " alt="" coords="1437,182,1459,204,1476,231,1479,249,1475,267,1456,298,1453,294,1470,265,1473,249,1471,233,1455,207,1436,187"/>
+<area shape="poly" id="edge46_Node000028_Node000011" title=" " alt="" coords="1417,183,1403,220,1400,216,1413,187"/>
+<area shape="poly" id="edge49_Node000029_Node000002" title=" " alt="" coords="1736,100,1627,108,1505,119,1394,135,1350,146,1317,159,1283,180,1252,207,1198,268,1157,330,1130,380,1126,376,1153,327,1194,265,1248,203,1280,176,1315,154,1348,141,1393,130,1504,114,1627,103,1741,99"/>
+<area shape="poly" id="edge50_Node000029_Node000007" title=" " alt="" coords="1828,108,1744,181,1684,224,1620,262,1561,288,1503,306,1502,301,1559,283,1617,258,1681,220,1740,177,1824,110"/>
+<area shape="poly" id="edge78_Node000029_Node000017" title=" " alt="" coords="1841,107,1831,219,1827,215,1837,111"/>
+<area shape="poly" id="edge79_Node000029_Node000026" title=" " alt="" coords="1736,99,1640,107,1522,117,1397,134,1273,159,1175,192,1094,228,1092,223,1173,187,1271,154,1396,129,1522,112,1639,101,1741,98"/>
+<area shape="rect" id="Node000030" href="$_belos_ortho_manager_8hpp.html" title="Templated virtual class for providing orthogonalization/orthonormalization methods." alt="" coords="2065,157,2242,184"/>
+<area shape="poly" id="edge51_Node000029_Node000030" title=" " alt="" coords="1896,107,2085,152,2079,153,1896,112"/>
+<area shape="rect" id="Node000031" href="$_belos_teuchos_dense_adapter_8hpp.html" title="Full specialization of Belos::DenseMatTraits for Teuchos::SerialDenseMatrix with ordinal type int and..." alt="" coords="4138,232,4366,260"/>
+<area shape="poly" id="edge80_Node000029_Node000031" title=" " alt="" coords="1942,100,4124,235,4121,239,1942,105"/>
+<area shape="rect" id="Node000034" href="$_belos_kokkos_dense_adapter_8hpp.html" title="Full specialization of Belos::DenseMatTraits for Kokkos::DualView with arbitrary scalarType...." alt="" coords="3048,232,3270,260"/>
+<area shape="poly" id="edge81_Node000029_Node000034" title=" " alt="" coords="1942,105,3034,230,3029,231,1942,110"/>
+<area shape="poly" id="edge52_Node000030_Node000002" title=" " alt="" coords="2137,184,2010,275,1914,338,1831,364,1760,378,1695,385,1634,386,1507,381,1432,381,1346,386,1210,399,1209,393,1345,381,1432,376,1507,376,1634,380,1695,380,1759,373,1830,359,1912,333,2007,271,2132,186"/>
+<area shape="poly" id="edge53_Node000030_Node000007" title=" " alt="" coords="2062,177,1906,196,1816,213,1728,235,1699,248,1670,262,1587,288,1509,308,1508,303,1586,283,1668,258,1697,243,1726,230,1814,207,1905,191,2067,176"/>
+<area shape="poly" id="edge56_Node000030_Node000012" title=" " alt="" coords="2113,184,2051,208,1985,235,1920,269,1864,302,1862,297,1917,264,1983,230,2049,203,2107,186"/>
+<area shape="poly" id="edge55_Node000030_Node000014" title=" " alt="" coords="2169,182,2247,249,2352,333,2372,346,2390,354,2406,364,2422,382,2433,403,2441,426,2447,471,2443,467,2436,427,2428,405,2418,385,2403,368,2387,359,2370,351,2349,338,2243,253,2167,187"/>
+<area shape="poly" id="edge54_Node000030_Node000015" title=" " alt="" coords="2224,182,2276,201,2301,214,2324,230,2337,244,2345,258,2352,285,2360,311,2368,323,2381,333,2403,343,2438,351,2538,366,2671,377,2823,386,3141,397,3403,404,3398,404,3141,402,2823,392,2670,383,2538,371,2437,356,2402,348,2379,338,2364,326,2356,314,2347,287,2340,260,2333,247,2321,234,2299,218,2274,206,2224,188"/>
+<area shape="poly" id="edge57_Node000030_Node000031" title=" " alt="" coords="2243,172,4125,239,4120,241,2243,178"/>
+<area shape="poly" id="edge65_Node000030_Node000034" title=" " alt="" coords="2243,176,3035,235,3029,236,2243,181"/>
+<area shape="poly" id="edge60_Node000031_Node000009" title=" " alt="" coords="4203,260,4017,311,3966,326,3915,338,3821,349,3712,358,3459,368,3173,372,2870,371,2280,370,2027,375,1823,386,1779,392,1779,387,1822,381,2027,369,2280,365,2870,366,3173,366,3459,363,3711,353,3820,344,3914,333,3965,321,4015,305,4197,261"/>
+<area shape="poly" id="edge58_Node000031_Node000014" title=" " alt="" coords="4367,246,4519,252,4675,266,4739,277,4786,292,4802,301,4811,312,4812,324,4805,338,4792,346,4769,354,4700,369,4599,384,4472,398,4156,423,3788,445,3043,479,2527,498,2527,492,3043,474,3788,440,4155,418,4471,392,4598,379,4699,364,4768,349,4789,341,4801,334,4807,323,4806,314,4799,305,4784,297,4738,283,4674,271,4518,257,4367,251"/>
+<area shape="poly" id="edge59_Node000031_Node000015" title=" " alt="" coords="4254,258,4251,299,4243,320,4228,338,4196,352,4139,364,3975,382,3784,396,3615,404,3615,398,3784,390,3974,377,4138,358,4194,347,4225,334,4238,317,4245,298,4251,262"/>
+<area shape="poly" id="edge63_Node000031_Node000023" title=" " alt="" coords="4231,260,4158,303,4157,298,4226,261"/>
+<area shape="poly" id="edge64_Node000031_Node000024" title=" " alt="" coords="4367,247,4493,252,4632,262,4759,279,4810,291,4848,306,4870,320,4889,339,4918,380,4914,378,4885,343,4867,325,4845,310,4808,296,4758,284,4632,267,4493,257,4367,252"/>
+<area shape="rect" id="Node000032" title=" " alt="" coords="4290,308,4516,336"/>
+<area shape="poly" id="edge61_Node000031_Node000032" title=" " alt="" coords="4279,258,4365,301,4360,300,4278,263"/>
+<area shape="rect" id="Node000033" title=" " alt="" coords="4540,308,4790,336"/>
+<area shape="poly" id="edge62_Node000031_Node000033" title=" " alt="" coords="4327,258,4579,305,4573,305,4326,263"/>
+<area shape="poly" id="edge66_Node000034_Node000008" title=" " alt="" coords="3044,248,2808,254,2510,263,2223,281,2105,294,2015,311,1987,324,1958,338,1851,363,1766,372,1679,376,1570,386,1522,393,1522,388,1569,381,1679,370,1765,366,1850,358,1956,333,1985,319,2014,305,2104,289,2222,275,2510,257,2808,248,3050,248"/>
+<area shape="poly" id="edge67_Node000034_Node000014" title=" " alt="" coords="3270,248,3359,254,3451,264,3531,281,3563,292,3586,306,3614,334,3631,365,3634,382,3632,398,3626,414,3614,430,3597,438,3566,445,3463,457,3153,477,2801,491,2527,498,2527,493,2801,485,3153,472,3463,452,3565,440,3596,433,3610,426,3621,412,3627,397,3628,382,3626,367,3610,337,3582,310,3560,297,3530,286,3450,270,3359,259,3270,253"/>
+<area shape="poly" id="edge68_Node000034_Node000015" title=" " alt="" coords="3270,246,3355,251,3442,261,3516,279,3544,291,3563,306,3571,326,3566,347,3553,366,3537,384,3534,379,3549,363,3561,345,3566,326,3559,310,3541,296,3514,284,3441,266,3355,256,3270,251"/>
+<area shape="poly" id="edge71_Node000034_Node000023" title=" " alt="" coords="3270,253,4015,312,4010,312,3270,259"/>
+<area shape="poly" id="edge69_Node000034_Node000035" title=" " alt="" coords="3270,258,3656,305,3661,308,3656,308,3656,311,3270,263"/>
+<area shape="rect" id="Node000036" title=" " alt="" coords="2392,308,2552,336"/>
+<area shape="poly" id="edge70_Node000034_Node000036" title=" " alt="" coords="3050,257,2567,310,2567,305,3045,258"/>
+<area shape="rect" id="Node000037" title=" " alt="" coords="2576,308,2739,336"/>
+<area shape="poly" id="edge72_Node000034_Node000037" title=" " alt="" coords="3071,260,2754,309,2754,304,3066,261"/>
+<area shape="rect" id="Node000038" title=" " alt="" coords="2763,308,2920,336"/>
+<area shape="poly" id="edge73_Node000034_Node000038" title=" " alt="" coords="3104,260,2914,307,2913,301,3099,261"/>
+<area shape="rect" id="Node000039" title=" " alt="" coords="2944,308,3160,336"/>
+<area shape="poly" id="edge74_Node000034_Node000039" title=" " alt="" coords="3142,260,3084,302,3082,297,3137,261"/>
+<area shape="rect" id="Node000040" title=" " alt="" coords="3184,308,3349,336"/>
+<area shape="poly" id="edge75_Node000034_Node000040" title=" " alt="" coords="3179,258,3238,300,3232,298,3177,263"/>
+<area shape="rect" id="Node000041" title=" " alt="" coords="3373,308,3550,336"/>
+<area shape="poly" id="edge76_Node000034_Node000041" title=" " alt="" coords="3213,258,3395,304,3389,304,3213,263"/>
+<area shape="poly" id="edge77_Node000034_Node000042" title=" " alt="" coords="3270,249,3521,265,3672,282,3829,308,3823,308,3672,287,3521,271,3270,254"/>
+<area shape="poly" id="edge83_Node000043_Node000002" title=" " alt="" coords="139,263,114,278,90,296,77,315,78,324,83,334,101,345,131,356,221,373,343,385,485,394,782,402,1025,405,1020,406,782,407,484,399,343,391,221,378,129,361,99,350,79,338,72,326,72,314,86,292,111,273,142,259"/>
+<area shape="poly" id="edge84_Node000043_Node000007" title=" " alt="" coords="263,251,377,257,1356,314,1354,319,377,263,264,256"/>
+<area shape="poly" id="edge86_Node000043_Node000014" title=" " alt="" coords="205,258,312,295,445,333,606,369,733,392,861,408,1026,426,1418,458,1803,478,2134,489,2366,496,2361,496,2134,495,1803,484,1418,463,1025,431,860,414,732,397,605,375,443,338,310,300,205,263"/>
+<area shape="rect" id="Node000044" title=" " alt="" coords="94,308,319,336"/>
+<area shape="poly" id="edge85_Node000043_Node000044" title=" " alt="" coords="178,258,196,294,191,294,177,263"/>
+<area shape="poly" id="edge90_Node000045_Node000002" title=" " alt="" coords="450,186,420,200,391,217,381,227,375,237,374,247,380,259,397,277,420,293,485,322,567,346,660,364,759,378,856,388,1025,401,1020,402,855,393,758,383,659,369,565,351,483,327,417,298,393,281,375,261,369,248,370,235,376,223,387,213,417,195,454,184"/>
+<area shape="poly" id="edge88_Node000045_Node000007" title=" " alt="" coords="521,182,595,221,642,241,690,257,747,269,823,279,1008,296,1358,317,1353,318,1007,301,823,285,746,274,689,263,640,246,593,226,521,187"/>
+<area shape="poly" id="edge89_Node000045_Node000011" title=" " alt="" coords="577,175,1307,236,1303,240,577,181"/>
+<area shape="rect" id="Node000046" title=" " alt="" coords="390,232,575,260"/>
+<area shape="poly" id="edge91_Node000045_Node000046" title=" " alt="" coords="498,183,491,219,487,216,495,187"/>
 </map>
